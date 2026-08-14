@@ -1,0 +1,411 @@
+/* ================================
+   CONFIGURAÇÕES GERAIS
+================================ */
+
+:root {
+    --tamanho-fonte: 20px;
+
+    --fundo: #f5f5f5;
+    --texto: #171717;
+    --primaria: #173f8a;
+    --secundaria: #e8eefc;
+    --borda: #333333;
+    --branco: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background-color: var(--fundo);
+    color: var(--texto);
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: var(--tamanho-fonte);
+    line-height: 1.7;
+}
+
+
+/* ================================
+   ACESSIBILIDADE DO FOCO
+================================ */
+
+button,
+a {
+    outline: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 4px solid #ff9900;
+    outline-offset: 4px;
+}
+
+
+/* Link para pular conteúdo */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+
+    background: #000;
+    color: #fff;
+
+    padding: 12px 18px;
+
+    z-index: 1000;
+
+    font-weight: bold;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+
+/* ================================
+   CABEÇALHO
+================================ */
+
+.cabecalho {
+    background-color: var(--primaria);
+    color: white;
+
+    padding: 35px 20px;
+
+    text-align: center;
+}
+
+.cabecalho h1 {
+    max-width: 1000px;
+    margin: 0 auto 10px;
+
+    font-size: 2em;
+}
+
+.subtitulo {
+    max-width: 900px;
+    margin: 0 auto 30px;
+}
+
+
+/* ================================
+   FERRAMENTAS
+================================ */
+
+.acessibilidade {
+    max-width: 1100px;
+
+    margin: 30px auto 0;
+
+    padding: 20px;
+
+    background-color: white;
+    color: #111;
+
+    border-radius: 12px;
+
+    border: 3px solid white;
+}
+
+.acessibilidade h2 {
+    font-size: 1.3em;
+    margin-top: 0;
+}
+
+.botoes {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 12px;
+}
+
+button {
+    min-height: 50px;
+
+    padding: 10px 16px;
+
+    border: 2px solid #111;
+    border-radius: 8px;
+
+    background-color: #fff;
+    color: #111;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e8e8e8;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.status {
+    margin-bottom: 0;
+
+    font-weight: bold;
+}
+
+
+/* ================================
+   CONTEÚDO
+================================ */
+
+main {
+    width: 100%;
+
+    padding: 40px 20px;
+}
+
+.texto-enem {
+    max-width: 950px;
+
+    margin: 0 auto;
+
+    background-color: var(--branco);
+
+    padding: 45px;
+
+    border-radius: 14px;
+
+    border: 2px solid var(--borda);
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.texto-enem h2 {
+    color: var(--primaria);
+
+    font-size: 1.7em;
+
+    line-height: 1.3;
+
+    margin-top: 0;
+}
+
+.texto-enem p {
+    margin-bottom: 25px;
+}
+
+strong {
+    font-weight: 800;
+}
+
+
+/* ================================
+   DESTAQUE
+================================ */
+
+.destaque {
+    margin: 30px 0;
+
+    padding: 25px;
+
+    background-color: var(--secundaria);
+
+    border-left: 8px solid var(--primaria);
+
+    border-radius: 8px;
+}
+
+.destaque p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ================================
+   CHAMADA FINAL
+================================ */
+
+.chamada {
+    margin-top: 40px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background-color: var(--primaria);
+
+    color: white;
+
+    border-radius: 12px;
+
+    border: 3px solid var(--primaria);
+}
+
+.chamada h2 {
+    color: white;
+}
+
+.chamada p {
+    font-size: 1.4em;
+
+    margin-bottom: 0;
+}
+
+
+/* ================================
+   RODAPÉ
+================================ */
+
+footer {
+    padding: 30px 20px;
+
+    text-align: center;
+
+    background-color: #222;
+
+    color: white;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* ================================
+   ALTO CONTRASTE
+================================ */
+
+body.alto-contraste {
+    --fundo: #000;
+    --texto: #fff;
+    --primaria: #000;
+    --secundaria: #000;
+    --borda: #fff;
+    --branco: #000;
+
+    background-color: #000;
+    color: #fff;
+}
+
+body.alto-contraste .cabecalho {
+    background-color: #000;
+    color: #fff;
+
+    border-bottom: 4px solid #fff;
+}
+
+body.alto-contraste .acessibilidade {
+    background-color: #000;
+    color: #fff;
+
+    border: 3px solid #fff;
+}
+
+body.alto-contraste button {
+    background-color: #000;
+    color: #fff;
+
+    border: 3px solid #fff;
+}
+
+body.alto-contraste button:hover {
+    background-color: #333;
+}
+
+body.alto-contraste .texto-enem {
+    background-color: #000;
+    color: #fff;
+
+    border: 3px solid #fff;
+
+    box-shadow: none;
+}
+
+body.alto-contraste .texto-enem h2 {
+    color: #fff;
+}
+
+body.alto-contraste .destaque {
+    background-color: #000;
+    color: #fff;
+
+    border: 3px solid #fff;
+}
+
+body.alto-contraste .chamada {
+    background-color: #000;
+    color: #fff;
+
+    border: 3px solid #fff;
+}
+
+body.alto-contraste footer {
+    background-color: #000;
+
+    border-top: 3px solid #fff;
+}
+
+
+/* ================================
+   RESPONSIVIDADE
+================================ */
+
+@media (max-width: 700px) {
+
+    body {
+        --tamanho-fonte: 19px;
+    }
+
+    .cabecalho {
+        padding: 25px 15px;
+    }
+
+    .cabecalho h1 {
+        font-size: 1.6em;
+    }
+
+    main {
+        padding: 20px 10px;
+    }
+
+    .texto-enem {
+        padding: 25px 20px;
+    }
+
+    .botoes {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+
+/* ================================
+   REDUÇÃO DE MOVIMENTO
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    button {
+        transition: none;
+    }
+}
